@@ -5,3 +5,6 @@
 Please use this wiki for documenting interesting configuration or troubleshooting information
 that would be useful to others but perhaps too specialized or complex to be included in the
 [Zero to JupyterHub guide](https://zero-to-jupyterhub.readthedocs.io/).
+
+- [Using OpenStack deployment issue](https://github.com/jupyterhub/zero-to-jupyterhub-k8s/issues/340):
+  Provides discussion about deploying on an OpenStack instance.
