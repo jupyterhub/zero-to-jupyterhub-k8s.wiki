@@ -8,3 +8,5 @@ that would be useful to others but perhaps too specialized or complex to be incl
 
 - [Using OpenStack deployment issue](https://github.com/jupyterhub/zero-to-jupyterhub-k8s/issues/340):
   Provides discussion about deploying on an OpenStack instance.
+- [Using LDAPauthenticator issue](https://github.com/jupyterhub/zero-to-jupyterhub-k8s/issues/264):
+  Provides discussion on using the LDAP authenticator with Zero to JupyterHub.
