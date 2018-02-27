@@ -1,4 +1,4 @@
-**Zero to JupyterHub**, provides resources for deploying JupyterHub (a multi-user server, manages and proxies multiple instances of the single-user Jupyter notebook server) to a [Kubernetes]( cluster.
+**Zero to JupyterHub**, provides resources for deploying JupyterHub (a multi-user server, manages and proxies multiple instances of the single-user Jupyter notebook server) to a [Kubernetes](https://kubernetes.io/) cluster.
 
 ## Resources
 
